@@ -1,6 +1,6 @@
 cask "camera-manager" do
-  version "0.1.0"
-  sha256 "1aaaafc39ad3d1d16537252d85e7cdc14a46fc251f2d16d29de1e39304f77a45"
+  version "0.1.1"
+  sha256 "dc47480b405f3edd32e96169dcb4739ffa7113f22a5c81881baaec6107340a95"
 
   url "https://github.com/yunixd/camera-manager/releases/download/v#{version}/Camera-Manager-#{version}-arm64.zip"
   name "Camera Manager"
